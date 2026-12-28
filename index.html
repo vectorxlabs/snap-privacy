@@ -97,7 +97,7 @@
 
     <header>
       <div class="app-name">Snap: Quiz Battles</div>
-      <p>Developed by Vector0 &nbsp;·&nbsp; Effective date: June 12, 2026</p>
+      <p>Developed by Vector0 &nbsp;·&nbsp; Effective date: December 27, 2026</p>
     </header>
 
     <h1>Privacy Policy</h1>
@@ -107,60 +107,67 @@
     <div class="highlight-box">
       <p><strong style="color:#f1f5f9;">The short version:</strong></p>
       <ul>
-        <li>Snap has no server accounts and no ads or analytics SDKs. Sign in with Apple is optional, and what it returns stays on your device.</li>
-        <li>Your name, email, contacts, and location are never collected.</li>
-        <li>The only data that leaves your device is anonymous gameplay data used to power Ghost Battles, described below.</li>
-        <li>That data is deleted from our servers within 90 days.</li>
+        <li>You can play without an account, and Snap shows no third-party ads.</li>
+        <li>We do not collect your name, email, contacts or precise location.</li>
+        <li>Some features send game data to our servers: recorded rounds, live rooms with friends, and daily usage counts.</li>
+        <li>Google Analytics is used <strong>only if you say yes</strong> when Snap asks. You can change your mind in Profile.</li>
+        <li>We do not sell your data or use it for advertising.</li>
       </ul>
     </div>
 
     <h2>1. Who We Are</h2>
-    <p>Snap: Quiz Battles is developed and published by <strong style="color:#f1f5f9;">Vector0</strong>. If you have any questions about this policy, contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
+    <p>Snap: Quiz Battles is developed and published by Vector0. Questions about this policy go to <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
 
     <h2>2. What Stays on Your Device</h2>
-    <p>Your display name, settings, progress, streaks, XP, level, lifetime accuracy, and the record of which questions you have already seen are stored only on your device (Apple's <code>@AppStorage</code> / <code>UserDefaults</code>). They are never uploaded.</p>
-    <p><strong style="color:#f1f5f9;">Sign in with Apple (optional).</strong> If you tap "Sign in with Apple" from the Profile tab, Apple returns a permanent user identifier and (on first sign-in only) the display name you authorized. Both values are stored only in your device's local storage. Neither is ever transmitted to our servers, and your display name is never shown to other players. Apple itself may log the sign-in event under its own privacy policy — see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. You can revoke Snap's access at any time from <strong>iOS Settings → Apple Account → Sign-In &amp; Security → Sign in with Apple → Snap</strong>.</p>
+    <p>The name you choose, settings, progress, streaks, XP, badges, accuracy, Daily 5 history and the record of questions you have seen are stored on your device. We do not upload them.</p>
+    <p><strong style="color:#f1f5f9;">Sign in with Apple (optional).</strong> If you use it, Apple gives the app an identifier and, the first time, the name you allowed. Both are stored only on your device. They are not sent to our servers, and other players do not see them. Apple may log the sign-in under its own privacy policy. You can revoke access in your iPhone's settings for your Apple Account.</p>
 
-    <h2>3. Ghost Battles (Online Feature)</h2>
-    <p>Snap's live battle lobbies match you against "ghosts" — replays of rounds that other real players finished earlier. To make this work, the app uploads a small record to our server after each finished round. That record contains:</p>
+    <h2>3. Recorded Rounds</h2>
+    <p>Rival rounds can include rounds that other people played earlier. To make that work, the app sends a small record to our server after a timed round:</p>
     <ul>
-      <li>the quiz category and difficulty level</li>
-      <li>which questions you answered correctly or incorrectly (as a simple right/wrong list)</li>
-      <li>an app-generated pseudonym (for example, "QuickFalcon") created by the app itself — never your real name or anything you typed</li>
-      <li>a one-way hash (SHA-256) of a random identifier created when the app is installed</li>
+      <li>the category, your level, and, for the Daily Gauntlet, its date</li>
+      <li>which answers were right or wrong</li>
+      <li>a name made up by the app, such as "QuickFalcon", never your own</li>
+      <li>a one-way code made from a random value created when the app was installed</li>
     </ul>
-    <p>This record is shown to other players as a ghost rival in their lobbies, along with an approximate recency label such as "played 2h ago."</p>
+    <p>Other players may see the made-up name, the level and how the round went. We use the code to avoid matching you with your own rounds and to prevent abuse. It is not your hardware or advertising identifier, and it changes if you reinstall the app. Records are deleted within 90 days.</p>
 
-    <p><strong style="color:#f1f5f9;">About the identifier.</strong> The identifier is a random value generated by the app at install time. It is not your hardware ID, advertising ID, or Apple ID, and it cannot be used to identify you or your device. It is hashed before it ever leaves your phone, and it is regenerated if you delete and reinstall the app. We use it only to avoid matching you against your own past rounds and to prevent abuse of the service.</p>
+    <h2>4. Live Rooms</h2>
+    <p>Live rooms let friends play the same questions together, in the app or in a web browser. While you are in a room, our server handles:</p>
+    <ul>
+      <li>a made-up name and a character, which the others in the room can see</li>
+      <li>your answers, how quickly you gave them, and your score. Others see whether you have answered, whether you were right, and your score</li>
+      <li>a random key for that room, so you can get back in if your connection drops. In a browser, the key is kept in that browser's storage</li>
+    </ul>
+    <p>There is no chat. Anyone who has a room's code or link can join it while it is open, so share it only with people you want to play with. The room and everything in it is deleted about a minute after the last person leaves, or after about 30 minutes without activity.</p>
 
-    <p><strong style="color:#f1f5f9;">What is never sent.</strong> Your name or display name, email address, Apple ID, contacts, location, photos, or any other personal information. Ghost Battles data cannot be linked to you as a person.</p>
+    <h2>5. Daily Usage Counts</h2>
+    <p>At most once a day, the app sends a few numbers: that it was opened, whether you use iPhone or Android, the app version, whether this is the first time it was opened, how many days ago it was installed, and how many rounds of each kind were finished. They carry no name and no identifier for you or your phone, and we keep only daily totals. This is on by default. You can turn it off in Profile, under "Share anonymous usage counts".</p>
 
-    <h2>4. Data Retention</h2>
-    <p>Ghost round records are automatically deleted from our servers within 90 days of upload. Because the data is anonymous and the identifier resets on reinstall, we have no way to look up which records belong to a specific person — which also means we cannot service individual deletion requests; instead, all records age out automatically.</p>
-    <p>Local game data persists on your device until you delete the app. To erase all locally stored data, uninstall Snap; iOS will remove its sandbox including all <code>@AppStorage</code> values and your Sign in with Apple credential reference. Reinstalling starts you from a fresh state with a new auto-generated handle and a new random identifier.</p>
+    <h2>6. Google Analytics (Only If You Agree)</h2>
+    <p>Snap asks before using Google Analytics. If you say yes, the app shares with Google how you use it: the screens you open, what you tap, how your rounds and answers go, waiting and start times, and errors. Google connects these to an identifier for this installation of the app and also records your device model, system version, language and an approximate location worked out from your internet address.</p>
+    <p>It does not include your name or anything you type, and we do not use it for advertising. You can turn it off at any time in Profile, under "Share detailed usage data". Google handles this data under <a href="https://policies.google.com/privacy">its own privacy policy</a>.</p>
 
-    <h2>5. Service Providers</h2>
-    <p>Ghost Battles data is processed and stored on Cloudflare infrastructure (Cloudflare Workers and D1), acting as our hosting provider. Cloudflare processes this data on our behalf and does not use it for its own purposes.</p>
+    <h2>7. Service Providers</h2>
+    <p>Our servers run on Cloudflare, which handles this data for us. Like any internet service, it receives your internet address in order to deliver the app's requests, and keeps short-lived technical logs that we use to find faults and prevent abuse. We do not add internet addresses to game records. Google provides Google Analytics, as described above.</p>
 
-    <h2>6. No Sale, No Sharing, No Tracking</h2>
-    <p>We do not sell or share your data with anyone. The app contains no advertising, analytics, or tracking SDKs, and the gameplay data described above is never used for advertising or tracking of any kind.</p>
+    <h2>8. No Sale, No Tracking</h2>
+    <p>We do not sell your data. We do not use it for advertising or to track you across other companies' apps and websites.</p>
 
-    <h2>7. Children's Privacy</h2>
-    <p>Snap is a general-audience trivia game. We do not knowingly collect personal information from anyone, including children. The only data transmitted is the anonymous gameplay data described above. If you believe a child has provided personal information, please contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
+    <h2>9. Deleting Your Data</h2>
+    <p>Deleting the app removes what is stored on your device, unless your phone keeps its own backup. Recorded rounds and live rooms are deleted on their own, as described above. They hold nothing that tells us who you are, so we usually cannot find one person's records on request.</p>
 
-    <h2>8. Your Rights</h2>
-    <p>Depending on where you live, you may have rights regarding your personal data under laws such as GDPR (European Union) or CCPA (California). Since the only data we collect is anonymous and cannot be linked to you as a person, most of these rights are satisfied by default. If you have questions or requests, contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
+    <h2>10. Children's Privacy</h2>
+    <p>Snap is a general-audience trivia game. We do not knowingly collect personal information from children. If you believe a child has given us personal information, contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>.</p>
 
-    <h2>9. Changes to This Policy</h2>
-    <p>If we change what data the app collects, we will update this page and the effective date above before the change ships, and call out the change in the App Store release notes for the version that introduces it.</p>
+    <h2>11. Your Rights</h2>
+    <p>Depending on where you live, you may have rights over your personal data, for example under the GDPR in the European Union or the CCPA in California. Contact us at <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a> with any question or request.</p>
 
-    <h2>10. Support &amp; Contact</h2>
-    <p>For privacy questions, support, bug reports, or category requests:</p>
-    <p>
-      <strong style="color:#f1f5f9;">Vector0</strong><br />
-      <a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a>
-    </p>
-    <p>Every email gets a reply, usually within 48 hours.</p>
+    <h2>12. Changes to This Policy</h2>
+    <p>If we change what data the app collects, we will update this page and the effective date above before the change ships, and mention it in the release notes.</p>
+
+    <h2>13. Support &amp; Contact</h2>
+    <p>For privacy questions, support, bug reports or category requests:<br>Vector0<br><a href="mailto:vectorxlabs@gmail.com">vectorxlabs@gmail.com</a></p>
 
     <footer>
       <p>© 2026 Vector0. All rights reserved. Snap: Quiz Battles.</p>
